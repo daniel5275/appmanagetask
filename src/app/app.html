@@ -1,0 +1,26 @@
+<div>
+  <h2>My ToDo List</h2>
+
+<input
+  type="text"
+  placeholder="Task title..."
+  [(ngModel)]="newTitle"
+  (keyup.enter)="addTask()"
+/>
+<button (click)="addTask()">Add</button>
+
+<div *ngFor="let t of tasks; let i = index" style="display: flex; gap: 8px; align-items: center;">
+  <!-- Checkbox يبدّل الحالة مباشرة -->
+  <input type="checkbox" [(ngModel)]="t.done" />
+
+  <!-- نعدّيو القيم للطفل للعرض فقط -->
+  <app-task
+    [taskTitle]="t.title"
+    [isDone]="t.done">
+  </app-task>
+
+  <button (click)="deleteTask(i)">Delete</button>
+</div>
+</div>
+
+

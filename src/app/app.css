@@ -1,0 +1,141 @@
+/* 🎨 Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🌈 خلفية متحركة */
+/* الحاوية الزجاجية */
+.card {
+  width: min(560px, 92vw);
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+  padding: 28px 32px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* باقي التنسيقات متاعك (العنوان/الأزرار/الليست…) تبقى هنا */
+h2 { text-align:center; margin-bottom:20px; color:#3b3b98; }
+input[type="text"]{ width:72%; padding:12px; border:1.5px solid #ccc; border-radius:10px 0 0 10px; }
+input[type="text"]:focus{ border-color:#667eea; box-shadow:0 0 4px rgba(102,126,234,.4); }
+button{ padding:12px 18px; border:none; border-radius:0 10px 10px 0; background:#667eea; color:#fff; font-weight:600; cursor:pointer; }
+button:hover{ background:#5563d6; transform:scale(1.03); }
+
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* 🧱 Card (App Root) */
+
+
+/* 🧾 Header */
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #3b3b98;
+  letter-spacing: 0.5px;
+}
+
+/* ➕ Input + Add button */
+input[type="text"] {
+  width: 72%;
+  padding: 12px;
+  border-radius: 10px 0 0 10px;
+  border: 1.5px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 4px rgba(102, 126, 234, 0.4);
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 0 10px 10px 0;
+  background: #667eea;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #5563d6;
+  transform: scale(1.03);
+}
+
+/* 📋 Tasks list container */
+div[style*='display:flex'] {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin: 10px 0;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  transition: box-shadow 0.25s ease, transform 0.1s ease;
+}
+
+div[style*='display:flex']:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transform: translateY(-2px);
+}
+
+/* 🟢 Checkbox */
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #667eea;
+  cursor: pointer;
+}
+
+/* 🔘 Delete button */
+button:last-of-type {
+  background: #ff6b6b;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+}
+
+button:last-of-type:hover {
+  background: #e63946;
+}
+
+/* 📊 Stats text */
+p {
+  text-align: center;
+  color: #444;
+  margin-top: 12px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+h2, h3 {
+  letter-spacing: 0.3px;
+  font-weight: 600;
+}
+
+p {
+  font-weight: 400;
+  color: #555;
+  line-height: 1.5;
+}

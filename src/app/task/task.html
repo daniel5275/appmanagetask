@@ -1,0 +1,13 @@
+<div class="task-container">
+  <div class="task-info">
+    <h3 [class.done]="isDone">{{ taskTitle }}</h3>
+    <p>Status: {{ isDone ? 'Completed' : 'Pending' }}</p>
+    <p *ngIf="!isDone">This task is not done yet!</p>
+    <p *ngIf="isDone">Task completed!</p>
+  </div>
+
+  <!-- الزرّ على اليمين -->
+  <div class="task-actions">
+    <button (click)="markAsDone()" [disabled]="isDone">Mark as Done</button>
+  </div>
+</div>
